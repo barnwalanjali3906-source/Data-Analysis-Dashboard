@@ -24,3 +24,15 @@ Dashboard Interaction <a href="https://github.com/barnwalanjali3906-source/Data-
 - Ensured data consistency by standardizing data types, formats, and correcting inconsistencies.
 - Used Excel Pivot Tables to summarize and analyze key patient metrics.
 - Created an interactive dashboard using KPI cards, charts, graphs, and slicers to present insights.
+
+## Project Insights
+- A total of 469 patients visited the emergency room.
+- The average patient waiting time was 35.04 minutes.
+- The average patient satisfaction score was 4.63.
+- 57% of patients were attended to on time, while 43% experienced delays.
+- 46% of patients were admitted, while 54% were not admitted.
+- Patient visits varied across different age groups and genders.
+- Department-wise analysis highlighted variations in patient referrals.
+
+## Conclusion
+The dashboard provides a clear overview of hospital emergency room performance. It helps identify patient trends, waiting time issues, admission patterns, and department-wise referrals. These insights can support better decision-making, improve operational efficiency, and enhance patient care.
