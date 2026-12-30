@@ -25,6 +25,9 @@ Dashboard Interaction <a href="https://github.com/barnwalanjali3906-source/Data-
 - Used Excel Pivot Tables to summarize and analyze key patient metrics.
 - Created an interactive dashboard using KPI cards, charts, graphs, and slicers to present insights.
 
+## Dashboard
+<img width="1591" height="689" alt="dashboard picture" src="https://github.com/user-attachments/assets/6329afa3-d4c6-4590-9eb5-703687796e11" />
+
 ## Project Insights
 - A total of 469 patients visited the emergency room.
 - The average patient waiting time was 35.04 minutes.
